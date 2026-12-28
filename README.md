@@ -62,14 +62,14 @@ Use the frontend agent to fix the layout of the orders page on phones.
 - **Arabic and English together:** true right-to-left layouts, Arabic typefaces, mixed-direction text, and search that treats أ إ آ ا as the same letter.
 - **Separate rules for apps and pages:** dashboards people use all day are not designed like landing pages.
 - **Every state:** loading, empty, error and full, for every part that loads data.
-- **Docker included:** the finished front end starts with `docker compose up --build`.
+- **Asks about Docker first:** one quick question before the work starts. Say no, and it skips Docker completely.
 
 ## How it works
 
 1. **Understand.** Reads the project and works out who uses it and what they came to do.
 2. **Plan.** Every screen, state and user path, then a check against looking generic.
 3. **Build.** Design tokens first, then the most important screen, checked in a browser before the rest.
-4. **Test.** Every control and form, eight screen widths, keyboard use, both languages, and Docker.
+4. **Test.** Every control and form, eight screen widths, keyboard use, both languages, and Docker if you use it.
 5. **Report.** What was built, what was tested, what failed, and what it still needs from you.
 
 ## Works best as a team
@@ -78,7 +78,7 @@ Each agent works alone, but they are made to follow each other:
 
 | Step | Agent | Job |
 | --- | --- | --- |
-| 1 | **frontend** (this one) | Designs and builds the pages, and sets up Docker for them |
+| 1 | **frontend** (this one) | Designs and builds the pages |
 | 2 | [backend](https://github.com/Alameh777/backend-agent) | Studies the front end, shows a plan, then builds everything behind it |
 | 3 | [qa](https://github.com/Alameh777/qa-agent) | Tests the whole project, fixes the problems and writes the report |
 

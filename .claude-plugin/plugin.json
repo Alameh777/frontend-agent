@@ -1,7 +1,7 @@
 {
   "name": "frontend-agent",
-  "version": "1.0.0",
-  "description": "Front-end agent for Claude Code: designs, builds and tests interfaces that don't look AI-generated, in Arabic and English, with Docker included.",
+  "version": "1.1.0",
+  "description": "Front-end agent for Claude Code: designs, builds and tests interfaces that don't look AI-generated, in Arabic and English, with optional Docker.",
   "author": {
     "name": "Alameh",
     "url": "https://github.com/Alameh777"

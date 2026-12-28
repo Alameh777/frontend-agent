@@ -8,7 +8,7 @@
     {
       "name": "frontend-agent",
       "source": "./",
-      "description": "Front-end agent for Claude Code: designs, builds and tests interfaces that don't look AI-generated, in Arabic and English, with Docker included."
+      "description": "Front-end agent for Claude Code: designs, builds and tests interfaces that don't look AI-generated, in Arabic and English, with optional Docker."
     }
   ]
 }
