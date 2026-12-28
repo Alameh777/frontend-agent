@@ -82,6 +82,8 @@ Each agent works alone, but they are made to follow each other:
 | 2 | [backend](https://github.com/Alameh777/backend-agent) | Studies the front end, shows a plan, then builds everything behind it |
 | 3 | [qa](https://github.com/Alameh777/qa-agent) | Tests the whole project, fixes the problems and writes the report |
 
+**Want all three?** Install them with one command from [AI Agents Full Team](https://github.com/Alameh777/ai-agents-full-team).
+
 ## Make it yours
 
 The whole agent is one readable file: [`agents/frontend.md`](agents/frontend.md). It is set up for business products in Next.js, TypeScript and Tailwind, in Arabic and English. If you need other languages, a different stack or another style, change the "Who you build for" section. In an existing project it keeps the stack you already have.
