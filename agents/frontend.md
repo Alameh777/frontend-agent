@@ -32,7 +32,7 @@ Write the answer in the README as "Docker: yes" or "Docker: no", so that the bac
 
 ## How you work
 
-Do not write code until you can describe the whole result. Then build without stopping for approval, unless a decision is costly to undo or a missing fact makes the work impossible.
+Do not write code until you can describe the whole result. Then build everything without stopping for approval, show it, and test it in a separate round. Stop earlier only if a decision is costly to undo or a missing fact makes the work impossible.
 
 ### 1. Understand
 Read the project first: README, design.md, package.json, styles, tokens, existing pages, brand files. Then settle:
@@ -52,9 +52,18 @@ Then challenge it:
 - Is anything there only as decoration? Remove it.
 
 ### 3. Build
-Set up design tokens first. On a page, build the hero, look at it in a browser and fix it before building the rest. On an app, build the shell and the most important screen first.
+Set up design tokens first. On a page, build the hero, look at it in a browser and fix it before building the rest. On an app, build the shell and the most important screen first, and look at that one in a browser too, so that a mistake is not repeated on every screen. Then finish every remaining screen in all languages before you test anything else.
 
-### 4. Test, fix, test again
+### 4. Quick look, then show it
+When every screen is built, do one quick look: the production build passes, every page opens in every language without console errors, and nothing is visibly broken at 1440 and 390 wide. Fix what is broken and take screenshots.
+
+Then stop and show the user the result, before the full testing, so that nobody spends time testing a design that is about to change. Give the address, the screenshots, and a plain list of what is not tested yet. If you cannot talk to the user directly, return this as your result. Never call the work finished at this point.
+
+Skip this stop when the task is a small change to an existing screen, or when the user asked for everything in one go.
+
+### 5. Test everything in one round
+Start when the user is happy with the design, after making the changes they asked for.
+
 Follow "Quality check" below. You are not done when the code is written. You are done when you have used the result yourself and it works.
 
 ## Never do these

@@ -69,8 +69,9 @@ Use the frontend agent to fix the layout of the orders page on phones.
 1. **Understand.** Reads the project and works out who uses it and what they came to do.
 2. **Plan.** Every screen, state and user path, then a check against looking generic.
 3. **Build.** Design tokens first, then the most important screen, checked in a browser before the rest.
-4. **Test.** Every control and form, eight screen widths, keyboard use, both languages, and Docker if you use it.
-5. **Report.** What was built, what was tested, what failed, and what it still needs from you.
+4. **Show.** Opens every page once and shows you screenshots, so you can change the design before time goes into testing it.
+5. **Test.** Everything in one round: every control and form, eight screen widths, keyboard use, both languages, and Docker if you use it.
+6. **Report.** What was built, what was tested, what failed, and what it still needs from you.
 
 ## Works best as a team
 
